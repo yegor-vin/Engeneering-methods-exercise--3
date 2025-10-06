@@ -1,0 +1,149 @@
+% Metódy inžinierskej práce
+\documentclass{coursepaper}
+
+\usepackage[english]{babel}
+\usepackage[IL2]{fontenc} % better for Ľ character
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{url} % \url for formatting URLs
+\usepackage{hyperref} % clickable links
+\usepackage{cite}
+
+\pagestyle{headings}
+
+\title{Title\thanks{Semester project in the course Engineering Work Methods, academic year 2015/16, supervisor: Name Surname}}
+
+\author{Yegor Vinnyk\\[2pt]
+	{\small Slovak University of Technology in Bratislava}\\
+	{\small Faculty of Informatics and Information Technologies}\\
+	{\small \texttt{...@stuba.sk}}
+}
+
+\date{\small September 30, 2015}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\ldots
+\end{abstract}
+
+\section{Introduction}
+
+Motivate the reader and explain the topic of your document. The introduction is usually not divided into subsections.
+
+Explicitly describe the structure of the article. Here is an example.
+The basic problem mentioned in the introduction is explained in more detail in Section~\ref{some-section}.
+Important related topics are described in Sections~\ref{important} and~\ref{more-important}.
+Final notes are given in Section~\ref{conclusion}.
+
+\section{Some Section} \label{some-section}
+
+Everything is clear from Fig.~\ref{f:decision}. 
+
+\begin{figure*}[tbh]
+\centering
+%\includegraphics[scale=1.0]{diagram.pdf}
+Text can also be presented as a figure. After creating the diagram, remove the \texttt{\%} before the \verb|\includegraphics| command.
+\caption{Decisive argument.}
+\label{f:decision}
+\end{figure*}
+
+\section{Another Section} \label{another}
+
+The basic problem is therefore explained in Section~\ref{another:explanation}, and then in Section~\ref{another:additional}.\footnote{Sometimes you may also need a footnote.}
+
+It may seem that the problem does not actually exist~\cite{Coplien:MPD}, but it has been shown that it does~\cite{Czarnecki:Staged, Czarnecki:Progress}. Nevertheless, even today we encounter various questionable opinions online~\cite{PLP-Framework}. Important points can be emphasized~\cite{zdorazit}.
+
+\subsection{Some Explanation} \label{another:explanation}
+
+Sometimes a list is required:
+
+\begin{itemize}
+\item one item
+\item second item
+	\begin{itemize}
+	\item x
+	\item y
+	\end{itemize}
+\end{itemize}
+
+The same list, but numbered:
+
+\begin{enumerate}
+\item one item
+\item second item
+	\begin{enumerate}
+	\item x
+	\item y
+	\end{enumerate}
+\end{enumerate}
+
+\subsection{Additional Explanation} \label{another:additional}
+
+\paragraph{Very important note.}
+Sometimes it is necessary to mark a paragraph with a heading. The text continues immediately after the heading.
+
+\section{Important Section} \label{important}
+
+\section{More Important Section} \label{more-important}
+
+\section{Conclusion} \label{conclusion}
+
+
+\section{Weather}
+
+\paragraph{Weather in Bratislava on 29.09}
+Current weather: 15 degrees
+
+\input{clanok.6.tex}
+
+\title{Top 10 Coldest Places in Slovakia}
+
+
+\begin{description}
+    \item[ 1] Lomnický štít (2,634 m)
+Average annual temperature: -3.9°C to -6.0°C
+
+Coldest month: January (-11°C to -16°C)
+
+Record low: Below -30°C
+
+Note: Highest permanent weather station in Slovakia
+
+    \item[ 2] Štrbské Pleso (1,357 m)
+Average annual temperature: 2.5°C
+
+Coldest month: January (-6.5°C average)
+
+Record low: -30.5°C
+
+Location: High Tatras
+
+    \item[ 3] Telgárt (900 m)
+Average annual temperature: 4.0°C
+
+Coldest month: January (-6.8°C average)
+
+Record low: -35.5°C
+
+Nickname: "Slovak Siberia"
+
+\end{description}
+
+
+\input{Conclusion.tex}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.5\textwidth]{ba-1-of-54-800x530.jpg}
+    \caption{Bratislava.}
+    \label{fig:cat}
+\end{figure}
+
+% Bibliography
+\bibliographystyle{alpha}  
+\bibliography{literatura}  % literatura.bib must be in the same folder
+
+\end{document}
